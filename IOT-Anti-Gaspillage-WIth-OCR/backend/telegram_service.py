@@ -7,8 +7,8 @@ import sqlite3
 class TelegramService:
     def __init__(self, db_file='auth.db'):
         """Initialize Telegram service for notifications"""
-        self.bot_token = os.getenv('TELEGRAM_BOT_TOKEN', '8277975446:AAE_B-mhChK0eGJDbIvyjBTgGDR-Q45L2w8')
-        self.channel_id = os.getenv('TELEGRAM_CHANNEL_ID', '-1003818138319')
+        self.bot_token = os.getenv('TELEGRAM_BOT_TOKEN', 'your telegram bot here')
+        self.channel_id = os.getenv('TELEGRAM_CHANNEL_ID', 'your channel id here')
         self.api_url = f'https://api.telegram.org/bot{self.bot_token}'
         self.db_file = db_file
         
