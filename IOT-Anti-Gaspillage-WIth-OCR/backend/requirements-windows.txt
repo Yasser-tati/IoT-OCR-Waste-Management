@@ -1,0 +1,15 @@
+# Alternative requirements for Windows if Pillow installation fails
+# Try installing Pillow separately first: pip install Pillow
+# Then install the rest: pip install -r requirements-windows.txt
+
+Flask==3.0.3
+Flask-CORS==4.0.1
+# Pillow - install separately: pip install Pillow
+easyocr==1.7.1
+opencv-python==4.10.0.84
+numpy==1.26.4
+python-dateutil==2.9.0
+openai==1.54.3
+python-dotenv==1.0.1
+werkzeug==3.0.3
+
